@@ -9,7 +9,7 @@ Some of the features are:
 * Administration (Process Administration, Security, Configuration, Calendars, Reports/KPI's, Logs)
 
 
-***
+<hr style="border:2px solid gray"> </hr>
 
 
 **Process Modeling with BPMN**
