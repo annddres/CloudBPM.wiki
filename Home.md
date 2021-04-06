@@ -4,11 +4,12 @@
 <img src="https://github.com/annddres/cloudbpm/blob/529d6fe38055d3929de01344b0b6484c3a3e06f6/images/img0.jpg" width="75%"></img>
 \
 Cloud BPM is a personal development project of a BPMS (Business Business Process Management System) using web technologies and enabled for the cloud.
-Some of the features are:
+\
+Some of the **features** are:
 * Process Design & Automation (Modeling with BPMN, Data Schemas Designer, Form Designer, Process Engine, Notifications/Alerts, Participants, API Integration)
 * Business Rules (Decision Tables, Nested Rules, API Integration)
 * Portal (Web/Mobile, Work List, Monitoring, Assignments, Alerts, Memos, Attachments)
-* Administration (Process Administration, Security, Configuration, Calendars, Reports/KPI's, Connectors, Logs)
+* Administration (Process Administration, Security, Configuration, Calendars, Reports/KPI's, Connectors SOAP/REST, Logs)
 * 100% Web (Cloud Enabled)
 \
 \
