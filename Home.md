@@ -48,7 +48,7 @@ Some of the **features** are:
 <img src="https://github.com/annddres/cloudbpm/blob/0e1ff674e5318d4bbc54862232f140bc87c8066f/images/img7.jpg" width="75%"></img>
 \
 \
-**Portal - Monitoring**
+**Portal - Monitoring Execution**
 \
 <img src="https://github.com/annddres/cloudbpm/blob/0e1ff674e5318d4bbc54862232f140bc87c8066f/images/img8.jpg" width="75%"></img>
 \
