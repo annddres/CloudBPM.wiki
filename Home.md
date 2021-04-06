@@ -1,5 +1,8 @@
 **Welcome to the Cloud BPM wiki!**
 \
+\
+<img src="https://github.com/annddres/cloudbpm/blob/529d6fe38055d3929de01344b0b6484c3a3e06f6/images/img0.jpg" width="50%"></img>
+\
 Cloud BPM is a personal development project of a BPMS (Business Business Process Management System) using web technologies and enabled for the cloud.
 Some of the features are:
 * 100% Web (Cloud Enabled)
@@ -7,40 +10,42 @@ Some of the features are:
 * Business Rules (Decision Tables, Nested Rules, API Integration)
 * Portal (Web/Mobile, Work List, Monitoring, Assignments, Alerts, Memos, Attachments)
 * Administration (Process Administration, Security, Configuration, Calendars, Reports/KPI's, Logs)
-![](https://github.com/annddres/cloudbpm/blob/529d6fe38055d3929de01344b0b6484c3a3e06f6/images/img0.jpg)
 \
 \
 **Process Modeling with BPMN**
-![](https://github.com/annddres/cloudbpm/blob/0e1ff674e5318d4bbc54862232f140bc87c8066f/images/img1.jpg)
+\
+<img src="https://github.com/annddres/cloudbpm/blob/0e1ff674e5318d4bbc54862232f140bc87c8066f/images/img1.jpg" width="50%"></img>
 \
 \
 **Data Schema Designer**
-![](https://github.com/annddres/cloudbpm/blob/0e1ff674e5318d4bbc54862232f140bc87c8066f/images/img2.jpg)
+\
+<img src="https://github.com/annddres/cloudbpm/blob/0e1ff674e5318d4bbc54862232f140bc87c8066f/images/img2.jpg" width="50%"></img>
 \
 \
 **Form Designer**
-![](https://github.com/annddres/cloudbpm/blob/0e1ff674e5318d4bbc54862232f140bc87c8066f/images/img3.jpg)
+\
+<img src="https://github.com/annddres/cloudbpm/blob/0e1ff674e5318d4bbc54862232f140bc87c8066f/images/img3.jpg" width="50%"></img>
 \
 \
 **Rule Designer**
-![](https://github.com/annddres/cloudbpm/blob/0e1ff674e5318d4bbc54862232f140bc87c8066f/images/img4.jpg)
+<img src="https://github.com/annddres/cloudbpm/blob/0e1ff674e5318d4bbc54862232f140bc87c8066f/images/img4.jpg" width="50%"></img>
 \
-![](https://github.com/annddres/cloudbpm/blob/0e1ff674e5318d4bbc54862232f140bc87c8066f/images/img5.jpg)
+<img src="https://github.com/annddres/cloudbpm/blob/0e1ff674e5318d4bbc54862232f140bc87c8066f/images/img5.jpg" width="50%"></img>
 \
-![](https://github.com/annddres/cloudbpm/blob/0e1ff674e5318d4bbc54862232f140bc87c8066f/images/img6.jpg)
+<img src="https://github.com/annddres/cloudbpm/blob/0e1ff674e5318d4bbc54862232f140bc87c8066f/images/img6.jpg" width="50%"></img>
 \
 \
 **Portal**
-![](https://github.com/annddres/cloudbpm/blob/0e1ff674e5318d4bbc54862232f140bc87c8066f/images/img7.jpg)
+<img src="https://github.com/annddres/cloudbpm/blob/0e1ff674e5318d4bbc54862232f140bc87c8066f/images/img7.jpg" width="50%"></img>
 \
-![](https://github.com/annddres/cloudbpm/blob/0e1ff674e5318d4bbc54862232f140bc87c8066f/images/img8.jpg)
+<img src="https://github.com/annddres/cloudbpm/blob/0e1ff674e5318d4bbc54862232f140bc87c8066f/images/img8.jpg" width="50%"></img>
 \
-![](https://github.com/annddres/cloudbpm/blob/0e1ff674e5318d4bbc54862232f140bc87c8066f/images/img9.jpg)
+<img src="https://github.com/annddres/cloudbpm/blob/0e1ff674e5318d4bbc54862232f140bc87c8066f/images/img9.jpg" width="50%"></img>
 \
-![](https://github.com/annddres/cloudbpm/blob/0e1ff674e5318d4bbc54862232f140bc87c8066f/images/img10.jpg)
+<img src="https://github.com/annddres/cloudbpm/blob/0e1ff674e5318d4bbc54862232f140bc87c8066f/images/img10.jpg" width="50%"></img>
 \
 \
 **Administration/BAM**
-![](https://github.com/annddres/cloudbpm/blob/0e1ff674e5318d4bbc54862232f140bc87c8066f/images/img11.jpg)
+<img src="https://github.com/annddres/cloudbpm/blob/0e1ff674e5318d4bbc54862232f140bc87c8066f/images/img11.jpg" width="50%"></img>
 \
-![](https://github.com/annddres/cloudbpm/blob/0e1ff674e5318d4bbc54862232f140bc87c8066f/images/img12.jpg)
+<img src="https://github.com/annddres/cloudbpm/blob/0e1ff674e5318d4bbc54862232f140bc87c8066f/images/img12.jpg" width="50%"></img>
