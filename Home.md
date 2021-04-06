@@ -31,7 +31,11 @@ Some of the features are:
 \
 <img src="https://github.com/annddres/cloudbpm/blob/0e1ff674e5318d4bbc54862232f140bc87c8066f/images/img4.jpg" width="75%"></img>
 \
+**Rule Designer - Execution**
+\
 <img src="https://github.com/annddres/cloudbpm/blob/0e1ff674e5318d4bbc54862232f140bc87c8066f/images/img5.jpg" width="75%"></img>
+\
+**Rule Designer - Complex**
 \
 <img src="https://github.com/annddres/cloudbpm/blob/0e1ff674e5318d4bbc54862232f140bc87c8066f/images/img6.jpg" width="75%"></img>
 \
