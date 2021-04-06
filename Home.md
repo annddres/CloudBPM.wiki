@@ -7,6 +7,7 @@ Some of the features are:
 * Business Rules (Decision Tables, Nested Rules, API Integration)
 * Portal (Web/Mobile, Work List, Monitoring, Assignments, Alerts, Memos, Attachments)
 * Administration (Process Administration, Security, Configuration, Calendars, Reports/KPI's, Logs)
+![](https://github.com/annddres/cloudbpm/blob/0e1ff674e5318d4bbc54862232f140bc87c8066f/images/img0.jpg)
 \
 \
 **Process Modeling with BPMN**
