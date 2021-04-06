@@ -59,7 +59,6 @@ Some of the features are:
 \
 **Portal - Attachments**
 \
-\
 <img src="https://github.com/annddres/cloudbpm/blob/0e1ff674e5318d4bbc54862232f140bc87c8066f/images/img10.jpg" width="75%"></img>
 \
 \
