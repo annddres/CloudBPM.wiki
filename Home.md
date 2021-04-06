@@ -31,9 +31,11 @@ Some of the features are:
 \
 <img src="https://github.com/annddres/cloudbpm/blob/0e1ff674e5318d4bbc54862232f140bc87c8066f/images/img4.jpg" width="75%"></img>
 \
+\
 **Rule Designer - Execution**
 \
 <img src="https://github.com/annddres/cloudbpm/blob/0e1ff674e5318d4bbc54862232f140bc87c8066f/images/img5.jpg" width="75%"></img>
+\
 \
 **Rule Designer - Complex**
 \
@@ -44,15 +46,19 @@ Some of the features are:
 \
 <img src="https://github.com/annddres/cloudbpm/blob/0e1ff674e5318d4bbc54862232f140bc87c8066f/images/img7.jpg" width="75%"></img>
 \
+\
 **Portal - Monitoring**
 \
 <img src="https://github.com/annddres/cloudbpm/blob/0e1ff674e5318d4bbc54862232f140bc87c8066f/images/img8.jpg" width="75%"></img>
+\
 \
 **Portal - Memos**
 \
 <img src="https://github.com/annddres/cloudbpm/blob/0e1ff674e5318d4bbc54862232f140bc87c8066f/images/img9.jpg" width="75%"></img>
 \
+\
 **Portal - Attachments**
+\
 \
 <img src="https://github.com/annddres/cloudbpm/blob/0e1ff674e5318d4bbc54862232f140bc87c8066f/images/img10.jpg" width="75%"></img>
 \
@@ -60,6 +66,7 @@ Some of the features are:
 **Administration**
 \
 <img src="https://github.com/annddres/cloudbpm/blob/0e1ff674e5318d4bbc54862232f140bc87c8066f/images/img11.jpg" width="75%"></img>
+\
 \
 **Reports/BAM**
 \
