@@ -79,7 +79,8 @@ Some of the **features** are:
 Some of the technologies used are:
 * ASP.NET / API REST
 * Javascript / CSS / HTML5
-* SQL Server / MySQL
+* SQL Server / MongoDB
+* Azure Services
 \
 \
 Some plugins used are:
