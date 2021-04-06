@@ -14,41 +14,41 @@ Some of the features are:
 \
 **Process Modeling with BPMN**
 \
-<img src="https://github.com/annddres/cloudbpm/blob/0e1ff674e5318d4bbc54862232f140bc87c8066f/images/img1.jpg" width="50%"></img>
+<img src="https://github.com/annddres/cloudbpm/blob/0e1ff674e5318d4bbc54862232f140bc87c8066f/images/img1.jpg" width="75%"></img>
 \
 \
 **Data Schema Designer**
 \
-<img src="https://github.com/annddres/cloudbpm/blob/0e1ff674e5318d4bbc54862232f140bc87c8066f/images/img2.jpg" width="50%"></img>
+<img src="https://github.com/annddres/cloudbpm/blob/0e1ff674e5318d4bbc54862232f140bc87c8066f/images/img2.jpg" width="75%"></img>
 \
 \
 **Form Designer**
 \
-<img src="https://github.com/annddres/cloudbpm/blob/0e1ff674e5318d4bbc54862232f140bc87c8066f/images/img3.jpg" width="50%"></img>
+<img src="https://github.com/annddres/cloudbpm/blob/0e1ff674e5318d4bbc54862232f140bc87c8066f/images/img3.jpg" width="75%"></img>
 \
 \
 **Rule Designer**
 \
-<img src="https://github.com/annddres/cloudbpm/blob/0e1ff674e5318d4bbc54862232f140bc87c8066f/images/img4.jpg" width="50%"></img>
+<img src="https://github.com/annddres/cloudbpm/blob/0e1ff674e5318d4bbc54862232f140bc87c8066f/images/img4.jpg" width="75%"></img>
 \
-<img src="https://github.com/annddres/cloudbpm/blob/0e1ff674e5318d4bbc54862232f140bc87c8066f/images/img5.jpg" width="50%"></img>
+<img src="https://github.com/annddres/cloudbpm/blob/0e1ff674e5318d4bbc54862232f140bc87c8066f/images/img5.jpg" width="75%"></img>
 \
-<img src="https://github.com/annddres/cloudbpm/blob/0e1ff674e5318d4bbc54862232f140bc87c8066f/images/img6.jpg" width="50%"></img>
+<img src="https://github.com/annddres/cloudbpm/blob/0e1ff674e5318d4bbc54862232f140bc87c8066f/images/img6.jpg" width="75%"></img>
 \
 \
 **Portal**
 \
-<img src="https://github.com/annddres/cloudbpm/blob/0e1ff674e5318d4bbc54862232f140bc87c8066f/images/img7.jpg" width="50%"></img>
+<img src="https://github.com/annddres/cloudbpm/blob/0e1ff674e5318d4bbc54862232f140bc87c8066f/images/img7.jpg" width="75%"></img>
 \
-<img src="https://github.com/annddres/cloudbpm/blob/0e1ff674e5318d4bbc54862232f140bc87c8066f/images/img8.jpg" width="50%"></img>
+<img src="https://github.com/annddres/cloudbpm/blob/0e1ff674e5318d4bbc54862232f140bc87c8066f/images/img8.jpg" width="75%"></img>
 \
-<img src="https://github.com/annddres/cloudbpm/blob/0e1ff674e5318d4bbc54862232f140bc87c8066f/images/img9.jpg" width="50%"></img>
+<img src="https://github.com/annddres/cloudbpm/blob/0e1ff674e5318d4bbc54862232f140bc87c8066f/images/img9.jpg" width="75%"></img>
 \
-<img src="https://github.com/annddres/cloudbpm/blob/0e1ff674e5318d4bbc54862232f140bc87c8066f/images/img10.jpg" width="50%"></img>
+<img src="https://github.com/annddres/cloudbpm/blob/0e1ff674e5318d4bbc54862232f140bc87c8066f/images/img10.jpg" width="75%"></img>
 \
 \
 **Administration/BAM**
 \
-<img src="https://github.com/annddres/cloudbpm/blob/0e1ff674e5318d4bbc54862232f140bc87c8066f/images/img11.jpg" width="50%"></img>
+<img src="https://github.com/annddres/cloudbpm/blob/0e1ff674e5318d4bbc54862232f140bc87c8066f/images/img11.jpg" width="75%"></img>
 \
-<img src="https://github.com/annddres/cloudbpm/blob/0e1ff674e5318d4bbc54862232f140bc87c8066f/images/img12.jpg" width="50%"></img>
+<img src="https://github.com/annddres/cloudbpm/blob/0e1ff674e5318d4bbc54862232f140bc87c8066f/images/img12.jpg" width="75%"></img>
