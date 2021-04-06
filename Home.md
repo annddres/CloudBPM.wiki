@@ -5,11 +5,11 @@
 \
 Cloud BPM is a personal development project of a BPMS (Business Business Process Management System) using web technologies and enabled for the cloud.
 Some of the features are:
-* 100% Web (Cloud Enabled)
 * Process Design & Automation (Modeling with BPMN, Data Schemas, Form Designer, Workflow Execution, Notifications/Alerts, API Integration)
 * Business Rules (Decision Tables, Nested Rules, API Integration)
 * Portal (Web/Mobile, Work List, Monitoring, Assignments, Alerts, Memos, Attachments)
 * Administration (Process Administration, Security, Configuration, Calendars, Reports/KPI's, Logs)
+* 100% Web (Cloud Enabled)
 \
 \
 **Process Modeling with BPMN**
