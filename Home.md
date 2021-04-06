@@ -28,6 +28,7 @@ Some of the features are:
 \
 \
 **Rule Designer**
+\
 <img src="https://github.com/annddres/cloudbpm/blob/0e1ff674e5318d4bbc54862232f140bc87c8066f/images/img4.jpg" width="50%"></img>
 \
 <img src="https://github.com/annddres/cloudbpm/blob/0e1ff674e5318d4bbc54862232f140bc87c8066f/images/img5.jpg" width="50%"></img>
@@ -36,6 +37,7 @@ Some of the features are:
 \
 \
 **Portal**
+\
 <img src="https://github.com/annddres/cloudbpm/blob/0e1ff674e5318d4bbc54862232f140bc87c8066f/images/img7.jpg" width="50%"></img>
 \
 <img src="https://github.com/annddres/cloudbpm/blob/0e1ff674e5318d4bbc54862232f140bc87c8066f/images/img8.jpg" width="50%"></img>
@@ -46,6 +48,7 @@ Some of the features are:
 \
 \
 **Administration/BAM**
+\
 <img src="https://github.com/annddres/cloudbpm/blob/0e1ff674e5318d4bbc54862232f140bc87c8066f/images/img11.jpg" width="50%"></img>
 \
 <img src="https://github.com/annddres/cloudbpm/blob/0e1ff674e5318d4bbc54862232f140bc87c8066f/images/img12.jpg" width="50%"></img>
