@@ -77,7 +77,7 @@ Some of the **features** are:
 \
 \
 Some of the technologies used are:
-* ASP.NET / API REST
+* ASP.NET / AJAX / API REST
 * Javascript / CSS / HTML5
 * SQL Server / MongoDB
 * Azure Services
