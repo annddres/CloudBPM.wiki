@@ -10,7 +10,7 @@ Some of the **features** are:
 * Business Rules (Decision Tables, Nested Rules, API Integration)
 * Portal (Work List, Monitoring, Assignments, Alerts, Memos, Attachments, Reports)
 * Administration (Process Administration, Security, Configuration, Calendars, Reports/KPI's, Connectors SOAP/REST, Logs)
-* 100% Web + Mobile + Cloud Enabled
+* 100% Web + Mobile + Cloud Enabled + Look & Feel Customization
 \
 \
 **Process Modeling with BPMN**
