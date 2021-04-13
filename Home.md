@@ -1,4 +1,4 @@
-**Welcome to the Cloud BPM wiki!**
+**Welcome to the Cloud BPMs wiki!**
 \
 \
 <img src="https://github.com/annddres/cloudbpm/blob/529d6fe38055d3929de01344b0b6484c3a3e06f6/images/img0.jpg" width="75%"></img>
