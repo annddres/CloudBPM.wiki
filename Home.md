@@ -1,7 +1,7 @@
 **Welcome to the Cloud BPMs wiki!**
 \
 \
-<img src="https://github.com/annddres/cloudbpm/blob/529d6fe38055d3929de01344b0b6484c3a3e06f6/images/img0.jpg" width="75%"></img>
+<img src="https://github.com/annddres/cloudbpm/blob/529d6fe38055d3929de01344b0b6484c3a3e06f6/images/img0.jpg" width="85%"></img>
 \
 Cloud BPM is a personal development project of a BPMS (Business Process Management System) using web technologies and enabled for the cloud.
 \
